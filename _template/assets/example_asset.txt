@@ -1,0 +1,23 @@
+# 示例素材文件
+
+这个文件占位，表示素材文件的存放位置。
+替换为实际素材（模板、图片、字体等），不需要就删除。
+
+素材文件**不会**被加载进上下文，而是用于最终产出。
+
+真实技能中的素材示例：
+- 品牌规范：logo.png、slides_template.pptx
+- 前端搭建：hello-world/ 目录，含 HTML/React 骨架
+- 字体排版：custom-font.ttf、font-family.woff2
+- 数据：sample_data.csv、test_dataset.json
+
+## 常见素材类型
+
+- 模板：.pptx、.docx、样板目录
+- 图片：.png、.jpg、.svg、.gif
+- 字体：.ttf、.otf、.woff、.woff2
+- 样板代码：项目目录、起始文件
+- 图标：.ico、.svg
+- 数据文件：.csv、.json、.xml、.yaml
+
+注意：这只是文本占位文件，实际素材可以是任何类型。
