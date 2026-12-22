@@ -1,6 +1,6 @@
 ---
 name: git-local-squash
-description: This skill should be used when the user asks to squash, compress, or tidy up several local Git commits into one clean commit, such as 压缩本地提交, 合并本地 commit, 整理杂项提交, squash local commits. It only rewrites commits that are solely on the local branch and never includes commits reachable from the tracking upstream/remote. The starting commit is always chosen by the user, defaulting to the oldest local-only commit.
+description: 把本地独有提交压缩成一次提交。适用于“压缩本地提交”“合并本地 commit”“整理杂项提交”“squash local commits”等场景。只处理 upstream..HEAD 里本地独有的提交，绝不纳入远端提交，不执行 push。执行前先只读检查，再由用户指定起点（默认最早的本地独有提交），确认后才重写，并自动创建备份分支。纯 git 原生命令，无外部依赖。
 agent_created: true
 ---
 
