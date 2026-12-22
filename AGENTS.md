@@ -25,14 +25,12 @@
 1. 复制 `_template/` 到一个合法的 hyphen-case 目录名，把 `SKILL.md` 的 `name` 改成同名。
 2. 写清 `description`：说明这个技能做什么、什么时候用，中英文触发词都可以写。
 3. 正文用中文、祈使/客观表达；核心流程留在 `SKILL.md`，详细资料放 `references/`，可执行逻辑放 `scripts/`，不要堆在一个文件里。
-
-## 已有技能
-
-- `git-local-squash/`：把本地独有提交压成一次提交。执行时必须遵守：先只读检查，再询问用户从哪个版本开始（默认最早的本地独有提交），用户确认后才重写；只处理 `upstream..HEAD`，绝不把远端提交纳入压缩结果，不执行 push。
+4. 添加skill之后，在README.md中补充一下列表。
 
 ## Git 与提交
 
-- 不 push、不 force push、不重写已推送历史。
+- 默认情况下只改工作区文件。
+- 不 commit 、push、 force push、不重写已推送历史。
 
 ## 行为约定
 
