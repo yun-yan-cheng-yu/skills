@@ -1,0 +1,13 @@
+[Unit]
+Description=__SERVICE__
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=__REMOTE_DIR__
+ExecStart=/usr/bin/java -jar __REMOTE_PATH__
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
